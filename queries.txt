@@ -1,0 +1,13 @@
+-- Esercizio DQL - Epicode
+
+-- 1. Estrai tutti i clienti con nome Mario
+SELECT * FROM clienti
+WHERE nome = 'Mario';
+
+-- 2. Nome e cognome dei clienti nati nel 1982
+SELECT nome, cognome FROM clienti
+WHERE anno_di_nascita = 1982;
+
+-- 3. Quante fatture hanno iva al 20%?
+SELECT COUNT(*) FROM fatture
+WHERE iva = 20;
